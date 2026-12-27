@@ -6,10 +6,13 @@ import os
 
 _OUT_NAME = "entry.txt"
 
-LINE = (
+# Split the single line into setup + punchline for readability;
+# concatenation reproduces the original line byte-for-byte.
+_SETUP = (
     "It's not forgotten, it's on strike: after 47 \"reset password\" emails, "
-    "my password decided I'd clearly forgotten it on purpose."
 )
+_PUNCHLINE = "my password decided I'd clearly forgotten it on purpose."
+LINE = _SETUP + _PUNCHLINE
 
 
 def main() -> None:
