@@ -4,6 +4,8 @@
 """
 import os
 
+_OUT_NAME = "entry.txt"
+
 LINE = (
     "It's not forgotten, it's on strike: after 47 \"reset password\" emails, "
     "my password decided I'd clearly forgotten it on purpose."
@@ -13,7 +15,7 @@ LINE = (
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+    with open(os.path.join(out_dir, _OUT_NAME), "w", encoding="utf-8") as fh:
         fh.write(LINE + "\n")
 
 
